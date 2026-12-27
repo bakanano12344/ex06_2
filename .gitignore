@@ -1,0 +1,16 @@
+/target/
+.settings/
+.idea/
+.classpath
+.project
+.springBeans
+*.iml
+*.log
+*.war
+*.zip
+.env*
+*db.properties
+*.psd
+/src/main/webapp/resources/pages/
+/src/main/webapp/resources/less/
+/src/main/webapp/resources/data/
